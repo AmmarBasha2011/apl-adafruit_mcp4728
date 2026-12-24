@@ -1,0 +1,20 @@
+{
+  "name": "adafruit_mcp4728",
+  "package": "adafruit-circuitpython-mcp4728",
+  "version": "1.0.0",
+  "title": "مكتبة adafruit_mcp4728 للغة APL",
+  "description": "مكتبة adafruit_mcp4728 للغة APL. كلمات عربية للغة APL تلف حزمة adafruit_mcp4728.",
+  "entry": "adafruit_mcp4728_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "adafruit-circuitpython-mcp4728"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "adafruit_mcp4728"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-adafruit_mcp4728"
+}
