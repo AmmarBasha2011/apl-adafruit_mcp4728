@@ -1,3 +1,5 @@
+Last updated: 2026-12-24
+
 # مكتبة adafruit_mcp4728 للغة APL
 
 مكتبة adafruit_mcp4728 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `adafruit_mcp4728`.
